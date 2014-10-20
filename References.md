@@ -1,40 +1,22 @@
 ## Background
-1. [A Visual Guide to Version Control](http://betterexplained.com/articles/a-visual-guide-to-version-control/) (betterexplained.com); __
+1. [A Visual Guide to Version Control](http://betterexplained.com/articles/a-visual-guide-to-version-control/) (betterexplained.com). Introduces some terminology that's generally used in the context of Git and other "version control" systems that are similar in purpose.
+2. [Intro to Distributed Version Control (Illustrated)](http://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/). Git is a _distributed_ version control system, which means that you're not _required_ to communicate with a central server for checkins and checkouts. This guide explains some of the differences between Git and traditional VCSes that require a central server.
 
-## Git References
+## For people without a primary background in programming
+1. [GitHub for Designers](http://www.oreilly.com/pub/e/2635). A 51-minute webcast by a Julie Horvath, a former designer and front-end developer at GitHub.
+2. "(GitHub for Web Designers)[http://www.lynda.com/GitHub-tutorials/GitHub-Web-Designers/162276-2.html?org=uc.edu]" video course on Lynda.com, Roughly 3 hours long.
+3. [Working with non-code files](https://help.github.com/categories/89/articles) category on the GitHub Help web site. This category demonstrates how to use GitHub to track and compare differences between non-code files such as bitmap and vector graphics formats (including PSD and SVG) as well as miscellany like geolocation data and 3D model files.
+4. [The Ultimate Guide to Version Control for Designers](http://sixrevisions.com/project-management/the-ultimate-guide-to-version-control-for-designers/). This article explains the use case for version control in design and explores a few different options for designers to incorporate a version control system into their workflow. None of which is Git, but the context is what's important.
+    * It should be noted that Adobe's Version Cue software (part of Adobe Bridge) is "[not a platform that Adobe will support going forward](https://blogs.adobe.com/jlockman/2011/02/14/version-cue-and-adobe-creative-suite-5/)." I don't know if the replacement is Adobe Drive or Creative Cloud or what.
 
-
-## GitHub References
-1. GitHub help
+## Other Git and GitHub references
+1. Git online documentation, ebook, and videos at the [official web site](http://git-scm.com/doc)
+1. [GitHub Help](
     * the "[What are some other good resources for learning Git and GitHub](https://help.github.com/articles/what-are-other-good-resources-for-learning-git-and-github/)" article
 2. [GitHub Training & Guides YouTube channel](http://www.youtube.com/user/GitHubGuides)
     * [GitHub & Git Foundations playlist](http://www.youtube.com/playlist?list=PLg7s6cbtAD15G8lNyoaYDuKZSKyJrgwB-)
 
 ## Tutorials
+1. [Git Immersion](http://gitimmersion.com/).
+    * Absolutely the best tutorial I've found (yet) if you want to learn command-line Git from scratch. Includes command-line Git installation instructions right on the front page (although if you install the GitHub GUI, you'll have this already). You work on a _very_ simple sample Ruby program, and no prior knowledge of Ruby is assumed.
 
-GitHub "Passion Projects" speaker series. The GDI co-founder lady is Sarah Chipps, and her talk is my favorite of those I've seen--yes, stick with it past the 3:00 mark.
-
-http://passion-projects.is/
-http://www.youtube.com/playlist?list=PL0lo9MOBetEHwWwo5s96ns25bIaFP2UoA
-
-
-Simon Allardice's intro-level programming courses on Lynda.com (this guy is a superstar):
-
-http://www.lynda.com/JavaScript-tutorials/Foundations-of-Programming-Fundamentals/83603-2.html?org=uc.edu
-http://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/81266-2.html?org=uc.edu
-http://www.lynda.com/Objective-C-tutorials/Objective-C-Essential-Training/143328-2.html?org=uc.edu
-
-
-
-And here's the ones I shared before, just so you have them all in one place. The "Working with non-code files" link on GitHub.com is the one where you can see image "diffing" (and the onion skin mode at the bottom of that page IS an animated GIF):
-
-
-
-[1] GitHub for Designers (51-minute webcast by a Julie Horvath, former GitHubber)
-  http://www.oreilly.com/pub/e/2635
-
-[2] "GitHub for Web Designers" video course on Lynda.com
-  http://www.lynda.com/GitHub-tutorials/GitHub-Web-Designers/162276-2.html?org=uc.edu
-
-[3] Working with non-code files - GitHub Help
-  https://help.github.com/categories/89/articles
