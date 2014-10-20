@@ -1,8 +1,8 @@
 What you actually need from this list:
 
-|Total beginner? | Designer?      | Programmer?    | Used another VCS?   | Intermediate Git user? |
-|----------------|----------------|----------------|---------------------|------------------------|
-|                |                |                |                     |                        |
+| Need a quick fix? | Total beginner? | Designer? | Programmer? | Used another VCS? | Intermediate Git user? |
+|-------------------|-----------------|-----------|-------------|-------------------|------------------------|
+|                   |                 |           |             |                   |                        |
 
 ## Background
 1. [A Visual Guide to Version Control](http://betterexplained.com/articles/a-visual-guide-to-version-control/) - betterexplained.com
@@ -17,8 +17,7 @@ What you actually need from this list:
     * The description on the site is "just a simple guide for getting started with git. no deep shit ;)" so you know it's good.
 4. [git ready](http://gitready.com/)
     * An outstanding cookbook-style reference that lets you learn Git one task at a time. Best when you know "I need to do this" and you know enough about Git and version control systems in general to know roughly what to look for.
-5. http://betterexplained.com/articles/aha-moments-when-learning-git/
-
+5. [Aha! Moments When Learning Git](http://betterexplained.com/articles/aha-moments-when-learning-git/) - betterexplained.com
 
 ## For people without a primary background in programming
 1. [GitHub for Designers](http://www.oreilly.com/pub/e/2635) - oreilly.com
@@ -51,6 +50,13 @@ What you actually need from this list:
 
 ## If you like top-ten lists
 1. [Top 10 Git Tutorials for Beginners](http://sixrevisions.com/resources/git-tutorials-beginners/) - six revisions.com
+2. [Highest Voted 'git' Questions on Stack Overflow](http://stackoverflow.com/questions/tagged/git?sort=votes&pageSize=15) - stackoverflow.com
 
 ## If you like storytelling/learning by analogy
 1. [The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html) - tom.preston-warner.com
+
+## When you're ready to learn more (enlightening conference talks) - youtube.com
+1. Michael Schwern's [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+    * An excellent visual explanation of every major Git feature using Tinker Toys. Suitable for anyone who's got the basic use cases for Git figured out, but has lots of questions about tagging, branching, and merging.
+2. Jessica Kerr's [Git Happens](https://www.youtube.com/watch?v=Dv8I_kfrFWw) - youtube.com
+    * Outstanding visual explanations of fundamental Git features, including a very distinct "Aha!" moment about interactive rebasing (`git rebase -i`), if you're an intermediate Git user and you're ready to process that kind of thing.
