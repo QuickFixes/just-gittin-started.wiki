@@ -55,8 +55,8 @@ What you actually need from this list:
 ## If you like storytelling/learning by analogy
 1. [The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html) - tom.preston-warner.com
 
-## When you're ready to learn more (enlightening conference talks) - youtube.com
-1. Michael Schwern's [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+## When you're ready to learn more (enlightening conference talks)
+1. Michael Schwern's [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)  - youtube.com
     * An excellent visual explanation of every major Git feature using Tinker Toys. Suitable for anyone who's got the basic use cases for Git figured out, but has lots of questions about tagging, branching, and merging.
 2. Jessica Kerr's [Git Happens](https://www.youtube.com/watch?v=Dv8I_kfrFWw) - youtube.com
     * Outstanding visual explanations of fundamental Git features, including a very distinct "Aha!" moment about interactive rebasing (`git rebase -i`), if you're an intermediate Git user and you're ready to process that kind of thing.
