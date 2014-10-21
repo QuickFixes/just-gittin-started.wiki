@@ -2,11 +2,11 @@ What you actually need from this list:
 
 | Need a quick fix?     | Beginner?            | Designer?                    | Programmer?        | Used another VCS?     | Intermediate Git user? |
 | --------------------- | -------------------- | ---------------------------- | ------------------ | --------------------- | -----------------------|
-| [cheatsheet][github]  | [visualguide][be]    | [webcast][oreilly]  | [gitcli][gitscm2]  | [gitready][gitready]  | [gitready][gitready]   |
-| [cheatsheet2][dudler] | [tools](#Tools)      | [githubgui][guimac]          | [gitimmersion][gi] | [nothard][garvin]     | [stackoverflow][so]    |
-| [gitready][gitready]  | [gitimmersion][gi]   | [lyndacourse][lynda]         | [mccullough][yt6]  | [gitready][gitready]  | [foundations][yt3]     |
-| [stackoverflow][so]   | [simplegit][dudler2] | [gitfordesigners][hoth]      | [gitforcs][eagain] |
-|                       | [gitready][gitready] |
+| [cheatsheet][github]  | [visualguide][be]    | [webcast][oreilly]           | [gitcli][gitscm2]  | [nothard][garvin]     | [gitready][gitready]   |
+| [cheatsheet2][dudler] | [tools](#Tools)      | [githubgui][guimac]          | [gitimmersion][gi] | [gitready][gitready]  | [stackoverflow][so]    |
+| [gitready][gitready]  | [gitimmersion][gi]   | [lyndacourse][lynda]         | [mccullough][yt6]  | [foundations][yt3]    | [foundations][yt3]     |
+| [stackoverflow][so]   | [simplegit][dudler2] | [gitfordesigners][hoth]      | [gitforcs][eagain] |                       | [schwerntalk][yt4]     |
+|                       | [gitready][gitready] |                              |                    |                       | [kerrtalk][yt5]        |
 
 ## Background
 1. [A Visual Guide to Version Control][be] - betterexplained.com
