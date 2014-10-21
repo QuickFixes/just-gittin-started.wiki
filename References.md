@@ -2,7 +2,7 @@ What you actually need from this list:
 
 | Need a quick fix?     | Beginner?            | Designer?                    | Programmer?        | Used another VCS?     | Intermediate Git user? |
 | --------------------- | -------------------- | ---------------------------- | ------------------ | --------------------- | -----------------------|
-| [cheatsheet][github]  | [visualguide][be]    | [designerswebcast][oreilly]  | [gitcli][gitscm2]  | [gitready][gitready]  | [gitready][gitready]   |
+| [cheatsheet][github]  | [visualguide][be]    | [webcast][oreilly]  | [gitcli][gitscm2]  | [gitready][gitready]  | [gitready][gitready]   |
 | [cheatsheet2][dudler] | [tools](#Tools)      | [githubgui][guimac]          | [gitimmersion][gi] | [nothard][garvin]     | [stackoverflow][so]    |
 | [gitready][gitready]  | [gitimmersion][gi]   | [lyndacourse][lynda]         | [mccullough][yt6]  | [gitready][gitready]  | [foundations][yt3]     |
 | [stackoverflow][so]   | [simplegit][dudler2] | [gitfordesigners][hoth]      | [gitforcs][eagain] |
