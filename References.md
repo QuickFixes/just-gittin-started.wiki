@@ -42,7 +42,7 @@ What you actually need from this list:
 ### Command-line Git references aimed at non-programmers
 1. [Intro to Git for Web Designers][ddepot]
     * Does a pretty good job of explaining what version control is, why it's basically essential for any large, multi-collaborator project, then leads into installation and use of command-line Git. Don't worry if you're not ready for this just yet. Nice GUI tools exist and we'll mostly be sticking with those for the workshop.
-  * I _do_ like how this page points out how you already _are_ very likely using some form of revision control for your own projects. That's what we're doing when we save files called `Banner graphic-1.ai`, `Banner graphic (B&W).ai`, `Banner graphic-FINAL GOOD.ai` and so on. It's nothing to be ashamed of. But for some kinds of project files (like web sites, code, and small graphic assets), Git takes all the burden of administering that kind of a system off of your shoulders&mdash;and does a _much_ better job of it.
+  * I _do_ like how this page points out how __you already are using some form of revision control for your own projects__. That's what we're doing when we save files called `Banner graphic-1.ai`, `Banner graphic (B&W).ai`, `Banner graphic-FINAL GOOD.ai` and so on. It's nothing to be ashamed of. But for some kinds of project files (like web sites, code, and small graphic assets), Git takes all the burden of administering that kind of a system off of your shoulders&mdash;and does a _much_ better job of it.
 2. [Version control for Designers][hoth]
     * An introduction to using Git for revision control, assuming no previous knowledge about version control systems
 
