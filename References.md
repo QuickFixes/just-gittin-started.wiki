@@ -1,14 +1,17 @@
 What you actually need from this list:
 
-| Need a quick fix?      | Total beginner?                | Designer?   | Programmer?   | Used another VCS?   | Intermediate Git user?          |
-| ---------------------- | -----------------              | ----------- | ------------- | ------------------- | ------------------------------- |
-| [cheatsheet][github]   | [visualguide][betterexplained] | [fordesigners][            |               |                     | [this][gitready]                |
-| [gitready][gitready]   | [gitimmersion][gitimmersion]   |             |               |                     | [this][gitready]                |
+| Need a quick fix?     | Beginner?            | Designer?                    | Programmer?        | Used another VCS?     | Intermediate Git user? |
+| --------------------- | -------------------- | ---------------------------- | ------------------ | --------------------- | -----------------------|
+| [cheatsheet][github]  | [visualguide][be]    | [designerswebcast][oreilly]  | [gitcli][gitscm2]  | [gitready][gitready]  | [gitready][gitready]   |
+| [cheatsheet2][dudler] | [tools](#Tools)      | [githubgui][guimac]          | [gitimmersion][gi] | [nothard][garvin]     | [stackoverflow][so]    |
+| [gitready][gitready]  | [gitimmersion][gi]   | [lyndacourse][lynda]         | [mccullough][yt6]  | [gitready][gitready]  | [foundations][yt3]     |
+| [stackoverflow][so]   | [simplegit][dudler2] | [gitfordesigners][hoth]      | [gitforcs][eagain] |
+|                       | [gitready][gitready] |
 
 ## Background
-1. [A Visual Guide to Version Control][betterexplained] - betterexplained.com
+1. [A Visual Guide to Version Control][be] - betterexplained.com
     * Introduces some terminology that's generally used in the context of Git and other "version control" systems that are similar in purpose.
-2. [Intro to Distributed Version Control (Illustrated)][betterexplained2] - betterexplained.com
+2. [Intro to Distributed Version Control (Illustrated)][be2] - betterexplained.com
     * Git is a _distributed_ version control system, which means that you're not _required_ to communicate with a central server for checkins and checkouts. This guide explains some of the differences between Git and traditional VCSes that require a central server.
 
 ## Tools
@@ -27,7 +30,7 @@ What you actually need from this list:
     * The description on the site is "just a simple guide for getting started with git. no deep shit ;)" so you know it's good.
 4. [git ready][gitready]
     * An outstanding cookbook-style reference that lets you learn Git one task at a time. Best when you know "I need to do this" and you know enough about Git and version control systems in general to know roughly what to look for.
-5. [Aha! Moments When Learning Git][betterexplained3] - betterexplained.com
+5. [Aha! Moments When Learning Git][be3] - betterexplained.com
 
 ## For people without a primary background in programming
 1. [GitHub for Designers][oreilly] - oreilly.com
@@ -49,7 +52,7 @@ What you actually need from this list:
 ## For people familiar with another version control system
 1. PJ Hyett's [Git Isn't Hard][archive] - web.archive.org
    * Gets linked from time to time (even though the actual blog post has been taken down) as an example of how easy it is to convert existing SVN "muscle memory" into  Git-oriented workflow. Only Git doesn't require setup and maintenance of a central SVN server, so you can get all the benefits of using Git in a project folder on the filesystem, no extra administration required.
-2. [Git is just too hard: Taking a closer look at a common misconception][thegarvin] - thegarvin.com
+2. [Git is just too hard: Taking a closer look at a common misconception][garvin] - thegarvin.com
    * Side-by-side comparison of common tasks in Git and SVN, for existing SVN users
 
 ## Tutorials
@@ -61,9 +64,9 @@ What you actually need from this list:
 2. [GitHub Help][github3]
     * There's a very comprehensive list of references at the "[What are some other good resources for learning Git and GitHub][github4]" article on GitHub help. In fact, their list is way better than this one!
     * a very comprehensive list, which includes some 
-4. [GitHub Training & Guides YouTube channel][youtube]
-    * The [GitHub Overview - Training playlist][youtube2] has some roughly hour-long videos that introduce you to the collaborative features of GitHub
-    * The [GitHub & Git Foundations playlist][youtube3] is a collection of short (5-6 minute) videos on specific Git topics like reverting, branching, and merging, which are __perfect__ when you know enough to be dangerous, but want to learn more about a specific Git function. Best for visual/aural learners, because each tutorial is a brief screencast (some cuts of a human explaining things some cuts of what you type on the command line to do those things).
+4. [GitHub Training & Guides YouTube channel][yt]
+    * The [GitHub Overview - Training playlist][yt2] has some roughly hour-long videos that introduce you to the collaborative features of GitHub
+    * The [GitHub & Git Foundations playlist][yt3] is a collection of short (5-6 minute) videos on specific Git topics like reverting, branching, and merging, which are __perfect__ when you know enough to be dangerous, but want to learn more about a specific Git function. Best for visual/aural learners, because each tutorial is a brief screencast (some cuts of a human explaining things some cuts of what you type on the command line to do those things).
 
 ## If you like top-ten lists
 1. [Top 10 Git Tutorials for Beginners][sixrevisions2] - six revisions.com
@@ -73,18 +76,26 @@ What you actually need from this list:
 1. [The Git Parable][tpw] - tom.preston-warner.com
 
 ## When you're ready to learn more (enlightening conference talks)
-1. Michael Schwern's [Git For Ages 4 And Up][youtube4]  - youtube.com
+1. Michael Schwern's [Git For Ages 4 And Up][yt4]  - youtube.com
     * An excellent visual explanation of every major Git feature using Tinker Toys. Suitable for anyone who's got the basic use cases for Git figured out, but has lots of questions about tagging, branching, and merging.
-2. Jessica Kerr's [Git Happens][youtube5] - youtube.com
+2. Jessica Kerr's [Git Happens][yt5] - youtube.com
     * Outstanding visual explanations of fundamental Git features, including a very distinct "Aha!" moment about interactive rebasing (`git rebase -i`), if you're an intermediate Git user and you're ready to process that kind of thing.
+
+## For gearheads (and CS majors)
+1. [Advanced Git: Graphs, Hashes, and Compression, Oh My! - YouTube][yt6]
+    * Really accessible explanations of Git's low-level plumbing by one of GitHub's full-time trainers. Includes SHA1 hashes, Git's object tree, components of the Git index, branching, and merging. 1 hour, 8 minutes.
+2. [Git for Computer Scientists][eagain]
+    * A "quick introduction to git internals for people who are not scared by words like Directed Acyclic Graph."
+
 
 <!-- Hyperlinks -->
 [adobe]: https://blogs.adobe.com/jlockman/2011/02/14/version-cue-and-adobe-creative-suite-5/
 [archive]: http://web.archive.org/web/20130204082702/http://hyett.com/2008/11/23/git-isnt-hard.html
-[betterexplained]: http://betterexplained.com/articles/a-visual-guide-to-version-control/
-[betterexplained2]: http://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/
-[betterexplained3]: http://betterexplained.com/articles/aha-moments-when-learning-git/
+[be]: http://betterexplained.com/articles/a-visual-guide-to-version-control/
+[be2]: http://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/
+[be3]: http://betterexplained.com/articles/aha-moments-when-learning-git/
 [ddepot]: http://www.webdesignerdepot.com/2009/03/intro-to-git-for-web-designers/
+[eagain]: http://eagain.net/articles/git-for-computer-scientists/
 [gitscm]: http://git-scm.com/doc
 [gitscm2]: http://git-scm.com/downloads
 [gitx]: http://gitx.frim.nl/
@@ -97,7 +108,7 @@ What you actually need from this list:
 [hoth]: http://hoth.entp.com/output/git_for_designers.html
 [dudler]: http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf
 [dudler2]: http://rogerdudler.github.io/git-guide/
-[gitimmersion]: http://gitimmersion.com/
+[gi]: http://gitimmersion.com/
 [gitready]: http://gitready.com/
 [lynda]: http://www.lynda.com/GitHub-tutorials/GitHub-Web-Designers/162276-2.html?org=uc.edu
 [oreilly]: http://www.oreilly.com/pub/e/2635
@@ -106,9 +117,10 @@ What you actually need from this list:
 [sixrevisions]: http://sixrevisions.com/project-management/the-ultimate-guide-to-version-control-for-designers/
 [sixrevisions2]: http://sixrevisions.com/resources/git-tutorials-beginners/
 [so]: http://stackoverflow.com/questions/tagged/git?sort=votes&pageSize=15
-[thegarvin]: http://www.thegarvin.com/2009/12/14/git-is-too-hard.html
-[youtube]: http://www.youtube.com/user/GitHubGuides
-[youtube2]: http://www.youtube.com/playlist?list=PLg7s6cbtAD15Das5LK9mXt_g59DLWxKUe
-[youtube3]: http://www.youtube.com/playlist?list=PLg7s6cbtAD15G8lNyoaYDuKZSKyJrgwB-
-[youtube4]: https://www.youtube.com/watch?v=1ffBJ4sVUb4
-[youtube5]: https://www.youtube.com/watch?v=Dv8I_kfrFWw
+[garvin]: http://www.thegarvin.com/2009/12/14/git-is-too-hard.html
+[yt]: http://www.youtube.com/user/GitHubGuides
+[yt2]: http://www.youtube.com/playlist?list=PLg7s6cbtAD15Das5LK9mXt_g59DLWxKUe
+[yt3]: http://www.youtube.com/playlist?list=PLg7s6cbtAD15G8lNyoaYDuKZSKyJrgwB-
+[yt4]: https://www.youtube.com/watch?v=1ffBJ4sVUb4
+[yt5]: https://www.youtube.com/watch?v=Dv8I_kfrFWw
+[yt6]: https://www.youtube.com/watch?v=ig5E8CcdM9g
