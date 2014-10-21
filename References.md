@@ -1,4 +1,3 @@
-
 What you actually need from this list:
 
 | Need a quick fix?      | Total beginner?                | Designer?   | Programmer?   | Used another VCS?   | Intermediate Git user?          |
@@ -34,11 +33,18 @@ What you actually need from this list:
 1. [GitHub for Designers][oreilly] - oreilly.com
     * A 51-minute webcast by a Julie Horvath, a former designer and front-end developer at GitHub.
 2. [GitHub for Web Designers][lynda] video course on Lynda.com. Roughly 3 hours long.
-3. [Working with non-code files][github2] category on the GitHub Help web site.
-    * This category demonstrates how to use GitHub to track and compare differences between non-code files such as bitmap and vector graphics formats (including PSD and SVG) as well as miscellany like geolocation data and 3D model files.
-4. [The Ultimate Guide to Version Control for Designers][sixrevisions] - sixrevisions.com
+3. [The Ultimate Guide to Version Control for Designers][sixrevisions] - sixrevisions.com
     * This article explains the use case for version control in design and explores a few different options for designers to incorporate a version control system into their workflow. Git isn't one of the systems mentioned (the article is from 2009 is why), but the context is what's important.
     * It should be noted that Adobe's Version Cue software (part of Adobe Bridge) is "[not a platform that Adobe will support going forward][adobe]." I don't know if the replacement is Adobe Drive or Creative Cloud or what.
+4. [Working with non-code files][github2] category on the GitHub Help web site.
+    * This category demonstrates how to use GitHub to track and compare differences between non-code files such as bitmap and vector graphics formats (including PSD and SVG) as well as miscellany like geolocation data and 3D model files.
+
+### Command-line Git references aimed at non-programmers
+1. [Intro to Git for Web Designers][ddepot]
+    * Does a pretty good job of explaining what version control is, why it's basically essential for any large, multi-collaborator project, then leads into installation and use of command-line Git. Don't worry if you're not ready for this just yet. Nice GUI tools exist and we'll mostly be sticking with those for the workshop.
+  * I _do_ like how this page points out how you already _are_ very likely using some form of revision control for your own projects. That's what we're doing when we save files called `Banner graphic-1.ai`, `Banner graphic (B&W).ai`, `Banner graphic-FINAL GOOD.ai` and so on. It's nothing to be ashamed of. But for some kinds of project files (like web sites, code, and small graphic assets), Git takes all the burden of administering that kind of a system off of your shoulders&mdash;and does a _much_ better job of it.
+2. [Version control for Designers][hoth]
+    * An introduction to using Git for revision control, assuming no previous knowledge about version control systems
 
 ## For people familiar with another version control system
 1. PJ Hyett's [Git Isn't Hard][archive] - web.archive.org
@@ -78,6 +84,7 @@ What you actually need from this list:
 [betterexplained]: http://betterexplained.com/articles/a-visual-guide-to-version-control/
 [betterexplained2]: http://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/
 [betterexplained3]: http://betterexplained.com/articles/aha-moments-when-learning-git/
+[ddepot]: http://www.webdesignerdepot.com/2009/03/intro-to-git-for-web-designers/
 [gitscm]: http://git-scm.com/doc
 [gitscm2]: http://git-scm.com/downloads
 [gitx]: http://gitx.frim.nl/
@@ -87,6 +94,7 @@ What you actually need from this list:
 [github2]: https://help.github.com/categories/89/articles
 [github3]: https://help.github.com/
 [github4]: https://help.github.com/articles/what-are-other-good-resources-for-learning-git-and-github/
+[hoth]: http://hoth.entp.com/output/git_for_designers.html
 [dudler]: http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf
 [dudler2]: http://rogerdudler.github.io/git-guide/
 [gitimmersion]: http://gitimmersion.com/
