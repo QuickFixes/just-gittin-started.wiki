@@ -56,7 +56,7 @@ What you actually need from this list:
    * Side-by-side comparison of common tasks in Git and SVN, for existing SVN users
 
 ## Tutorials
-1. [Git Immersion][gitimmersion] - gitimmersion.com
+1. [Git Immersion][gi] - gitimmersion.com
     * Absolutely the best tutorial I've found (yet) if you want to learn command-line Git from scratch. Includes command-line Git installation instructions right on the front page (although if you install the GitHub GUI, you'll have this already). You work on a _very_ simple sample Ruby program, and no prior knowledge of Ruby is assumed.
 
 ## Other Git and GitHub references
