@@ -13,6 +13,8 @@ What you actually need from this list:
     * Introduces some terminology that's generally used in the context of Git and other "version control" systems that are similar in purpose.
 2. [Intro to Distributed Version Control (Illustrated)][be2] - betterexplained.com
     * Git is a _distributed_ version control system, which means that you're not _required_ to communicate with a central server for checkins and checkouts. This guide explains some of the differences between Git and traditional VCSes that require a central server.
+3. [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+    * on GitHub.com; Markdown is the markup language used in GitHub issues, comments, and the default `README.md` for new repositories
 
 ## Tools
 1. [Official GitHub client for Windows][guiwin] - includes console Git and a colorized PowerShell environment
