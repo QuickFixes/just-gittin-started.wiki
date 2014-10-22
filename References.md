@@ -20,7 +20,7 @@ What you actually need from this list:
 1. [Official GitHub client for Windows][guiwin] - includes console Git and a colorized PowerShell environment
 2. [TortoiseGit][tortoise] - the Git flavor of the popular TortoiseSVN utility
 3. [Official GitHub client for Mac][guimac]
-4. [GitX][gitx] - another Mac OS X Git GUI; popular for it's very comprehensive branch visualizations
+4. [GitX][gitx] - another Mac OS X Git GUI; popular for its very comprehensive branch visualizations
 5. [Command-line clients][gitscm2] - already included if you download the GitHub GUI!
 6. [git-cola](http://git-cola.github.io/) - a cross-platform QT (KDE) client
 7. [Giggle](http://pkgs.org/search/giggle) - a GTK-based Git client that fits in with GNOME/XCFE desktops
