@@ -1,7 +1,0 @@
-==General==
-===What's all this weird GitHub lingo mean?===
-;repo : Repository. Your project + a database and some configuration files that Git uses to keep track of changes = a repository.
-
-
-
-==Mac GUI client==
