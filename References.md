@@ -90,11 +90,14 @@ What you actually need from this list:
     * A "quick introduction to git internals for people who are not scared by words like Directed Acyclic Graph."
 
 ##When things go wrong
-1. Jessica Kerr's [Git Happens][yt5] - youtube.com (try `gitk` or `git log --pretty=oneline --abbrev-commit --graph --decorate --all` or check out [the man page](http://man.cx/git-reflog) for `git reflog`)
+1. Jessica Kerr's [Git Happens][yt5] - youtube.com
+    * Some of the best advice in this video boils down to this: Stop. Breathe. Look at the tree. Try `gitk` or `git log --pretty=oneline --abbrev-commit --graph --decorate --all` or check out [the man page](http://man.cx/git-reflog) for `git reflog`. Check out all the [posts on her blog labeled "git"](http://blog.jessitron.com/search/label/git) and meditate on it for a while. There's a trend there: many of them have to do with fixing things when they go awry.
+    * Git saves almost everything, and is lazy about garbage collecting. You can move your HEAD pointer at will, even to places that you thought were lost in the sands of time. If you committed it, chances are, if it hasn't been too long ago, you can get it back. [This post](http://blog.jessitron.com/2013/11/git-i-want-my-stash-back.html) will give you some idea of how deep you can dig to bring back something you thought you lost.
+
 2. [Posts labeled "git"][kerrgit] on Jessica Kerr's blog
 3. [Highest Voted 'git' Questions on Stack Overflow][so] - stackoverflow.com
 4. Google the exact (error) message you got.
-    * Often the top result will be a Stack Overflow article that solves your problem. But blindly pasting commands off the Internet into a terminal is not advisable without some understanding of what's going to happen. This is like baking muffins from a Jiffy muffin mix: don't call yourself a baker yet. Go watch [Kerr][yt5], [Schwern][yt4], and [McCullough][yt6]. The epiphanies will come later.
+    * Often the top result will be a Stack Overflow article that solves your problem. But blindly pasting commands from the InterWebs into a terminal is not advisable without some understanding of what's going to happen. In the worst case, this is like baking muffins from a Jiffy muffin mix but the mix is actually explosives. Don't call yourself a baker yet. Go watch [Kerr][yt5], [Schwern][yt4], and [McCullough][yt6]. The epiphanies will come later.
 
 
 
