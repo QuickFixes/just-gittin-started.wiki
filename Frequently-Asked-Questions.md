@@ -2,7 +2,7 @@
 ###Where do I even begin if I don't know what to ask?
 1. Don't have a background in software development, or aren't very comfortable with command-line interfaces?
     * Get the official GitHub GUI ([Mac](https://mac.github.com/) | [Windows](https://windows.github.com/)), watch the "Quick Look" videos on the [GitHub Guides](http://www.youtube.com/user/GitHubGuides/) YouTube channel (Mac | [Windows](http://www.youtube.com/watch?v=YBbkvCrfDSo)), and refer to the "Getting Started" section of the online help ([Mac help](https://mac.github.com/help.html) | [Windows help](https://windows.github.com/help.html))
-    * Watch Julie Horvath's [GitHub for Designers webcast](http://www.oreilly.com/pub/e/2635) - 51 minutes
+    * **Watch Julie Horvath's [GitHub for Designers webcast](http://www.oreilly.com/pub/e/2635)** - 51 minutes
         * Julie was a designer and front-end developer at GitHub when this video was made, but this video explains Git and GitHub at a high enough level that most computer savvy folks can draw parallels to their own workflow.
     * If you have the time (the course is nearly 4 hours long), watch [GitHub for Web Designers](http://www.lynda.com/GitHub-tutorials/GitHub-Web-Designers/162276-2.html?org=uc.edu) on Lynda.com. Yes, even if you're not designer, _per se_. The material is just right for beginners of any stripe, even non-programmers.
 2. **Any presentation by [Jessica Kerr](http://jessitron.github.io/git-happens/)** (check [YouTube](http://www.youtube.com/results?search_query=jessica+kerr+git), too). [This talk](http://vimeo.com/46010208) on her home page is outstanding, and **only covers concepts**, no command line stuff
