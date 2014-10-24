@@ -12,6 +12,7 @@
 ###What if I'm going through the motions, but I don't really _understand_ Git?
 1. Any presentation by Jessica Kerr. See above.
 2. [Git For Ages 4 and Up](http://www.youtube.com/watch?v=1ffBJ4sVUb4) by Michael Schwern
+3. When you're ready to drink from the firehose, check out the [[References]] page in this project's wiki.
 
 ###What's all this weird GitHub lingo mean?
 
