@@ -6,7 +6,7 @@ What you actually need from this list:
 | [cheatsheet2][dudler] | [tools](#Tools)      | [githubgui][guimac]          | [gitimmersion][gi] | [gitready][gitready]  | [stackoverflow][so]    |
 | [gitready][gitready]  | [gitimmersion][gi]   | [lyndacourse][lynda]         | [mccullough][yt6]  | [foundations][yt3]    | [foundations][yt3]     |
 | [stackoverflow][so]   | [simplegit][dudler2] | [gitfordesigners][hoth]      | [gitforcs][eagain] |                       | [schwerntalk][yt4]     |
-| [whenthingsgowrong][#when-things-go-wrong]|[gitready][gitready] |           |                    |                       | [kerrtalk][yt5]        |
+| [oooops](#when-things-go-wrong)|[gitready][gitready] |                      |                    |                       | [kerrtalk][yt5]        |
 
 ## Background
 1. [A Visual Guide to Version Control][be] - betterexplained.com
