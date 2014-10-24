@@ -2,18 +2,19 @@ What you actually need from this list:
 
 | Need a quick fix?     | Beginner?            | Designer?                    | Programmer?        | Used another VCS?     | Intermediate Git user? |
 | --------------------- | -------------------- | ---------------------------- | ------------------ | --------------------- | -----------------------|
-| [cheatsheet][github]  | [visualguide][be]    | [webcast][oreilly]           | [gitcli][gitscm2]  | [nothard][garvin]     | [gitready][gitready]   |
-| [cheatsheet2][dudler] | [tools](#Tools)      | [githubgui][guimac]          | [gitimmersion][gi] | [gitready][gitready]  | [stackoverflow][so]    |
-| [gitready][gitready]  | [gitimmersion][gi]   | [lyndacourse][lynda]         | [mccullough][yt6]  | [foundations][yt3]    | [foundations][yt3]     |
-| [stackoverflow][so]   | [simplegit][dudler2] | [gitfordesigners][hoth]      | [gitforcs][eagain] |                       | [schwerntalk][yt4]     |
-| [oooops](#when-things-go-wrong)|[gitready][gitready] |                      |                    |                       | [kerrtalk][yt5]        |
+| [markdown][mdcheat]   | [visualguide][be]    | [webcast][oreilly]           | [gitcli][gitscm2]  | [nothard][garvin]     | [gitready][gitready]   |
+| [cheatsheet][github]  | [tools](#Tools)      | [githubgui][guimac]          | [gitimmersion][gi] | [gitready][gitready]  | [stackoverflow][so]    |
+| [cheatsheet2][dudler] | [gitimmersion][gi]   | [lyndacourse][lynda]         | [mccullough][yt6]  | [foundations][yt3]    | [foundations][yt3]     |
+| [gitready][gitready]  | [simplegit][dudler2] | [gitfordesigners][hoth]      | [gitforcs][eagain] |                       | [schwerntalk][yt4]     |
+| [stackoverflow][so]   | [gitready][gitready] |                              |                    |                       | [kerrtalk][yt5]        |
+| [oooops](#when-things-go-wrong)
 
 ## Background
 1. [A Visual Guide to Version Control][be] - betterexplained.com
     * Introduces some terminology that's generally used in the context of Git and other "version control" systems that are similar in purpose.
 2. [Intro to Distributed Version Control (Illustrated)][be2] - betterexplained.com
     * Git is a _distributed_ version control system, which means that you're not _required_ to communicate with a central server for checkins and checkouts. This guide explains some of the differences between Git and traditional VCSes that require a central server.
-3. [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+3. [Mastering Markdown][mastermd]
     * on GitHub.com; Markdown is the [markup language](https://en.wikipedia.org/wiki/Markdown) used in GitHub issues, comments, and the default `README.md` for new repositories
 
 ## Tools
@@ -126,6 +127,8 @@ What you actually need from this list:
 [gitready]: http://gitready.com/
 [kerrgit]: http://blog.jessitron.com/search/label/git
 [lynda]: http://www.lynda.com/GitHub-tutorials/GitHub-Web-Designers/162276-2.html?org=uc.edu
+[mastermd]: https://guides.github.com/features/mastering-markdown/
+[mdcheat]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 [oreilly]: http://www.oreilly.com/pub/e/2635
 [tortoise]: http://code.google.com/p/tortoisegit/
 [tpw]: http://tom.preston-werner.com/2009/05/19/the-git-parable.html
