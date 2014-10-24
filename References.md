@@ -89,6 +89,14 @@ What you actually need from this list:
 2. [Git for Computer Scientists][eagain]
     * A "quick introduction to git internals for people who are not scared by words like Directed Acyclic Graph."
 
+##When things go wrong
+1. Jessica Kerr's [Git Happens][yt5] - youtube.com (try `gitk` or `git log --pretty=oneline --abbrev-commit --graph --decorate --all` or check out [the man page](http://man.cx/git-reflog) for `git reflog`)
+2. [Posts labeled "git"][kerrgit] on Jessica Kerr's blog
+3. [Highest Voted 'git' Questions on Stack Overflow][so] - stackoverflow.com
+4. Google the exact (error) message you got.
+    * Often the top result will be a Stack Overflow article that solves your problem. But blindly pasting commands off the Internet into a terminal is not advisable without some understanding of what's going to happen. This is like baking muffins from a Jiffy muffin mix: don't call yourself a baker yet. Go watch [Kerr][yt5], [Schwern][yt4], and [McCullough][yt6]. The epiphanies will come later.
+
+
 
 <!-- Hyperlinks -->
 [adobe]: https://blogs.adobe.com/jlockman/2011/02/14/version-cue-and-adobe-creative-suite-5/
@@ -112,6 +120,7 @@ What you actually need from this list:
 [dudler2]: http://rogerdudler.github.io/git-guide/
 [gi]: http://gitimmersion.com/
 [gitready]: http://gitready.com/
+[kerrgit]: http://blog.jessitron.com/search/label/git
 [lynda]: http://www.lynda.com/GitHub-tutorials/GitHub-Web-Designers/162276-2.html?org=uc.edu
 [oreilly]: http://www.oreilly.com/pub/e/2635
 [tortoise]: http://code.google.com/p/tortoisegit/
