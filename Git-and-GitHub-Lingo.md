@@ -1,4 +1,4 @@
-###What's all this weird GitHub lingo mean?
+### What's all this weird GitHub lingo mean?
 
 this   | means
 -------|------
