@@ -120,6 +120,7 @@ So many of these it's hard to pick just a few!
 
 1. [Dillinger.io](http://dillinger.io/) - an online Markdown, syntax-highlighted editor, previewer, and converter
 2. [Heck Yes Markdown](http://heckyesmarkdown.com/) - an online "Markdownifier" + bookmarklets which take an existing web page, clean it up, and convert it to Markdown
+2. [ReText](https://github.com/retext-project/retext) - a cross-platform Markdown editor and previewer, written in Python. _Theoretically, you can just `pip3 install ReText` to get it, at least on a Linux system._
 3. [Marked](http://marked2app.com/) - OS X Markdown previewer
     * Marked isn't free, but Brett Terpstra [gives so incredibly much back to the community](http://brettterpstra.com/projects/), that there's no possibly way to begrudge him for wanting to pay the bills.
     * [nvALT](http://brettterpstra.com/projects/nvalt/) is free and open-source a note-taking app for OS X that syncs with Dropbox or Simplenote.com, and has built-in Markdown support. But it's not for previewing files that are elsewhere on the filesystem.
