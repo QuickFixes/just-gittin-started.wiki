@@ -100,7 +100,7 @@ What you actually need from this list (you might need to scroll to the right to 
 2. [Git for Computer Scientists][eagain]
     * A "quick introduction to git internals for people who are not scared by words like Directed Acyclic Graph."
 
-##When things go wrong
+## When things go wrong
 1. Jessica Kerr's [Git Happens][yt5] - youtube.com.
     * This video will not help you solve your problems immediately, but it will give you a framework of understanding that will almost assuredly help you unravel whatever is going on.
     * Some of the best advice in this video boils down to this: Stop. Breathe. Look at the tree. Try `gitk` (or [GitX][gitx] on a Mac) or `git log --pretty=oneline --abbrev-commit --graph --decorate --all` or check out [the man page](http://man.cx/git-reflog) for `git reflog`. Check out all the [posts on her blog labeled "git"](http://blog.jessitron.com/search/label/git) and meditate on it for a while. There's a trend there: many of them have to do with fixing things when they go awry.
