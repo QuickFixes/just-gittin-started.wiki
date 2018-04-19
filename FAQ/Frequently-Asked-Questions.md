@@ -1,5 +1,7 @@
-##General
-###Where do I even begin if I don't know what to ask?
+## General
+
+### Where do I even begin if I don't know what to ask?
+
 1. Don't have a background in software development, or aren't very comfortable with command-line interfaces?
     * Get the official GitHub GUI ([Mac](https://mac.github.com/) | [Windows](https://windows.github.com/)), watch the "Quick Look" videos on the [GitHub Guides](http://www.youtube.com/user/GitHubGuides/) YouTube channel (Mac | [Windows](http://www.youtube.com/watch?v=YBbkvCrfDSo)), and refer to the "Getting Started" section of the online help ([Mac help](https://mac.github.com/help.html) | [Windows help](https://windows.github.com/help.html))
     * **Watch Julie Horvath's [GitHub for Designers webcast](http://www.oreilly.com/pub/e/2635)** - 51 minutes
@@ -9,12 +11,13 @@
 3. [git - the simple guide - no deep shit!](http://rogerdudler.github.io/git-guide/)
 4. [Git Immersion](http://gitimmersion.com) - just dive right in!
 
-###What if I'm going through the motions, but I don't really _understand_ Git?
+### What if I'm going through the motions, but I don't really _understand_ Git?
+
 1. Any presentation by Jessica Kerr. See above.
 2. [Git For Ages 4 and Up](http://www.youtube.com/watch?v=1ffBJ4sVUb4) by Michael Schwern
 3. When you're ready to drink from the firehose, check out the [[References]] page in this project's wiki.
 
-###What's all this weird GitHub lingo mean?
+### What's all this weird GitHub lingo mean?
 
 this   | means
 -------|------
@@ -45,6 +48,6 @@ this     | means
 `pull` / `pull request`: 
 
 
-##Windows GUI client##
+## Windows GUI client
 
-##Mac GUI client##
+## Mac GUI client
